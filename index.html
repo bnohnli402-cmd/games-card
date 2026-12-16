@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIDev 210 — Выбор тем и 8 направлений программирования</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">AI<span>Dev</span> 210</a>
+        <nav class="nav-links">
+            <a href="index.html" class="active">Главная</a>
+            <a href="about.html">О нас</a>
+            <a href="test.html">Темы и 8 языков</a>
+            <a href="register.html">Регистрация</a>
+            <a href="education.html">Образование (210 дней)</a>
+            <a href="results.html">Результаты ИИ</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero-card">
+            <span class="badge">Выбирай любую тему или направление сам • 210 уроков по 75 минут</span>
+            <h1>Заходи, выбирай тему по душе и начинай учиться</h1>
+            <p class="lead">
+                На сайте собраны разные темы — от IT и программирования до спорта, бизнеса, языков и дизайна. Выбирай то, что интересно тебе прямо сейчас, либо используй тест и совет ИИ как дополнительный помощник, если сомневаешься.
+            </p>
+            <div class="cta-group">
+                <a href="test.html#tracks-block" class="btn-primary">Выбрать из 8 видов программирования →</a>
+                <a href="test.html#quiz-block" class="btn-secondary">Дополнительно: тест и совет ИИ</a>
+            </div>
+        </section>
+
+        <!-- Сразу при входе: разные темы -->
+        <section class="steps-section">
+            <h2>Разные темы на выбор (выбери любую)</h2>
+            <div id="home-topics-grid" class="tracks-grid"></div>
+        </section>
+
+        <!-- Сразу при входе: 8 видов программирования -->
+        <section class="steps-section">
+            <h2>8 видов программирования (нажми, чтобы выбрать)</h2>
+            <div id="home-8langs-grid" class="tracks-grid"></div>
+            <div class="controls-row right" style="margin-top: 16px;">
+                <a href="register.html" class="btn-success">Перейти к регистрации и урокам (210 дней) →</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 AIDev 210 — Платформа обучения. Разработано на HTML, CSS и JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
